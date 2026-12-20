@@ -1,0 +1,19 @@
+{
+  "name": "ramsey-codes-chief-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only MCP server over the Ramsey Rescue CODEs (FileMaker) Data API, run locally by a chief with their own login",
+  "main": "src/index.js",
+  "bin": { "ramsey-codes-mcp": "src/index.js" },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node scripts/check.js",
+    "capture-fixture": "node scripts/capture-personnel-fixture.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.76"
+  }
+}

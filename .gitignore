@@ -1,0 +1,4 @@
+node_modules/
+# Field names from live CODEs (values redacted): keep off GitHub
+test/fixtures/personnel_dev.captured.json
+.DS_Store
